@@ -1,0 +1,30 @@
+# Ignore Python virtual environment
+.venv/
+.venv1/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.h5
+*.ckpt
+*.keras
+
+# Ignore system and IDE files
+.DS_Store
+.idea/
+.vscode/
+*.log
+
+# Ignore data & model cache
+*.nii
+*.nii.gz
+*.npz
+*.npy
+*.pt
+*.pth
+
+# Ignore temporary files
+temp/
+tmp/
